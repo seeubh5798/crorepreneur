@@ -983,8 +983,9 @@ export const cosmos = {
   access: {
     badge: "Invite-only while we test",
     title: "Try it",
-    signIn: { label: "Sign in to Cosmos AI", href: "https://cosmos.crorepreneur.com/login" },
-    haveLogin: "Already have your login details? Sign in here.",
+    /** The product's own home page: what it does, the free tools, and Sign in for people with a login. */
+    explore: { label: "Explore Cosmos AI", href: "https://cosmos.crorepreneur.com" },
+    exploreLead: "See what it does, try the free tools, and sign in from there if you have your login.",
     noLogin: "No login yet?",
     request: {
       label: "Email us for access",

@@ -5,8 +5,8 @@ import { Reveal } from "@/components/ui/Reveal";
 
 /**
  * Our own product, Cosmos AI: what it does on the left, and on a dark card on the
- * right the two ways in while it is invite-only: sign in with your login, or email
- * us for one.
+ * right the two ways in while it is invite-only: explore it (its home page, free
+ * tools and sign-in), or email us for a login.
  */
 export function CosmosAI() {
   const { access } = cosmos;
@@ -59,9 +59,9 @@ export function CosmosAI() {
               <span className="inline-flex rounded-full bg-accent-soft px-3 py-1 text-[0.75rem] font-medium text-accent-text">{access.badge}</span>
               <p className="display mt-5 text-[clamp(2rem,4vw,2.75rem)] leading-none text-fg">{access.title}</p>
 
-              <p className="mt-6 text-[0.9375rem] leading-[1.6] text-fg-2">{access.haveLogin}</p>
+              <p className="mt-6 text-[0.9375rem] leading-[1.6] text-fg-2">{access.exploreLead}</p>
               <div className="mt-4">
-                <Button href={access.signIn.href}>{access.signIn.label}</Button>
+                <Button href={access.explore.href}>{access.explore.label}</Button>
               </div>
 
               <div className="mt-8 border-t border-line pt-6">
