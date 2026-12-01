@@ -3,6 +3,7 @@ import { Navbar } from "@/components/layout/Navbar";
 import { ScrollStory } from "@/components/motion/ScrollStory";
 import { Capabilities } from "@/components/sections/Capabilities";
 import { CaseStudies } from "@/components/sections/CaseStudies";
+import { CosmosAI } from "@/components/sections/CosmosAI";
 import { FinalCTA } from "@/components/sections/FinalCTA";
 import { Founder } from "@/components/sections/Founder";
 import { Hero } from "@/components/sections/Hero";
@@ -22,6 +23,7 @@ export default function Home() {
         <CaseStudies />
         <Capabilities />
         <Process />
+        <CosmosAI />
         <Founder />
         <FinalCTA />
       </main>

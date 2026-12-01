@@ -12,6 +12,7 @@ export const site = {
     { label: "Work", href: "#work" },
     { label: "Services", href: "#services" },
     { label: "Approach", href: "#approach" },
+    { label: "Cosmos AI", href: "#cosmos-ai" },
     { label: "Founder", href: "#founder" },
   ],
   /** The About page, linked from the navigation, the founder section and the footer. */
@@ -957,6 +958,38 @@ export const process = {
   ],
   /** Under the staircase. */
   note: "The graphs are illustrations, not data. Every campaign draws its own.",
+} as const;
+
+/**
+ * Our own product, Cosmos AI, at cosmos.crorepreneur.com. It is invite-only while we test it:
+ * people with a login sign in; everyone else emails us and gets a personal link to create one.
+ */
+export const cosmos = {
+  label: "Our product",
+  title: "Cosmos AI",
+  statement: "Script in. Reel out.",
+  body: "The platform we built to make and run short-video campaigns. Paste a script and get a finished AI video reel, approved by your team, posted everywhere your audience scrolls, with every comment answered and every click and sale tracked back to the reel.",
+  pointsLabel: "What it does",
+  points: [
+    "Turns a script into a ready-to-post AI video reel",
+    "Gets your team’s or client’s approval in one tap",
+    "Posts to Instagram, YouTube Shorts, TikTok, Snapchat, Moj and more",
+    "Answers comments and sends a DM with your product link",
+    "Tracks views, clicks and sales back to every reel",
+  ],
+  access: {
+    badge: "Invite-only while we test",
+    title: "Try it",
+    signIn: { label: "Sign in to Cosmos AI", href: "https://cosmos.crorepreneur.com/login" },
+    haveLogin: "Already have your login details? Sign in here.",
+    noLogin: "No login yet?",
+    request: {
+      label: "Email us for access",
+      subject: "Cosmos AI access",
+      body: "Hi Crorepreneur team,\n\nI’d like to try Cosmos AI.\n\nName:\nBrand or creator:\nInstagram handle:\nWhat I’d like to make:\n\nThanks!",
+    },
+    note: "Tell us your name, your brand or Instagram handle, and what you’d like to make. We’ll email you a personal link to create your login.",
+  },
 } as const;
 
 export const founderSection = {
