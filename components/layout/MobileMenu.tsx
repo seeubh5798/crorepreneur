@@ -101,7 +101,7 @@ export function MobileMenu({ open, onClose }: MobileMenuProps) {
               >
                 {item.label}
                 {"badge" in item ? (
-                  <span className="ml-3 inline-block rounded-full bg-accent-soft px-2.5 py-1 align-middle font-sans text-[0.8125rem] font-semibold uppercase leading-none tracking-[0.06em] text-accent-text">
+                  <span className="cosmos-nav-badge ml-3 inline-block rounded-full px-2.5 py-1 align-middle font-sans text-[0.8125rem] font-semibold uppercase leading-none tracking-[0.06em]">
                     {item.badge}
                   </span>
                 ) : null}

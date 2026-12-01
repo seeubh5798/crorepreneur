@@ -2231,3 +2231,205 @@ textarea.field-input {
     transition-duration: 0.01ms;
   }
 }
+
+/* ---------- Cosmos AI (our product): a band of deep space ---------- */
+
+.cosmos-space {
+  isolation: isolate;
+  overflow: hidden;
+  background:
+    radial-gradient(120% 80% at 80% 0%, rgba(76, 29, 149, 0.28), transparent 60%),
+    radial-gradient(90% 70% at 0% 100%, rgba(131, 24, 67, 0.18), transparent 60%),
+    #07060d;
+}
+
+.cosmos-sky {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.cosmos-star {
+  position: absolute;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 6px rgba(255, 255, 255, 0.55);
+  animation: cosmos-twinkle 4.8s ease-in-out infinite alternate;
+}
+
+@keyframes cosmos-twinkle {
+  from {
+    transform: scale(0.7);
+    filter: brightness(0.6);
+  }
+  to {
+    transform: scale(1.15);
+    filter: brightness(1.4);
+  }
+}
+
+.cosmos-nebula {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(40px);
+}
+
+/* Faint rings with a bright body riding each, turning slowly behind the card. */
+.cosmos-orbit {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid rgba(196, 181, 253, 0.13);
+  animation: cosmos-spin 70s linear infinite;
+}
+
+.cosmos-orbit::before {
+  content: "";
+  position: absolute;
+  top: 12%;
+  left: 12%;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #e9d5ff;
+  box-shadow: 0 0 16px 4px rgba(167, 139, 250, 0.75);
+}
+
+.cosmos-orbit-slow {
+  animation-duration: 120s;
+  animation-direction: reverse;
+  border-color: rgba(244, 114, 182, 0.09);
+}
+
+.cosmos-orbit-slow::before {
+  width: 6px;
+  height: 6px;
+  background: #fbcfe8;
+  box-shadow: 0 0 14px 3px rgba(244, 114, 182, 0.6);
+}
+
+@keyframes cosmos-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* The name, in a slow light sweep from white through violet and pink. */
+.cosmos-title {
+  background: linear-gradient(100deg, #ffffff 0%, #f5f3ff 28%, #c4b5fd 46%, #f0abfc 58%, #ffffff 76%, #ffffff 100%);
+  background-size: 240% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 28px rgba(139, 92, 246, 0.35));
+  animation: cosmos-shimmer 8s ease-in-out infinite;
+}
+
+@keyframes cosmos-shimmer {
+  0%,
+  100% {
+    background-position: 100% 0;
+  }
+  50% {
+    background-position: 0% 0;
+  }
+}
+
+/* "our own in-house AI": bold, lit from within. */
+.cosmos-ai-glow {
+  font-weight: 700;
+  background: linear-gradient(90deg, #c4b5fd, #f0abfc 55%, #93c5fd);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 10px rgba(167, 139, 250, 0.6));
+}
+
+/* The typed line's highlighted words glow as they appear. */
+.cosmos-typed .type-char[data-hl][data-on] {
+  color: #e9d5ff;
+  font-weight: 700;
+  text-shadow:
+    0 0 14px rgba(192, 132, 252, 0.8),
+    0 0 36px rgba(139, 92, 246, 0.45);
+}
+
+.cosmos-typed .type-char[data-caret="after"]::after,
+.cosmos-typed .type-char[data-caret="before"]::before {
+  background: #c4b5fd;
+  box-shadow: 0 0 10px rgba(196, 181, 253, 0.9);
+}
+
+/* Beta: a lit pill with a pulsing signal. */
+.cosmos-beta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.5rem 0.95rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #fff;
+  background: linear-gradient(90deg, rgba(124, 58, 237, 0.55), rgba(219, 39, 119, 0.45));
+  border: 1px solid rgba(216, 180, 254, 0.55);
+  box-shadow:
+    0 0 26px -4px rgba(167, 139, 250, 0.8),
+    inset 0 0 14px rgba(255, 255, 255, 0.08);
+}
+
+.cosmos-beta-dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: #f5d0fe;
+  animation: cosmos-pulse 1.9s ease-out infinite;
+}
+
+@keyframes cosmos-pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(245, 208, 254, 0.75);
+  }
+  100% {
+    box-shadow: 0 0 0 10px rgba(245, 208, 254, 0);
+  }
+}
+
+/* The menu's Beta tag, lit the same way. */
+.cosmos-nav-badge {
+  color: #fff;
+  background: linear-gradient(90deg, #7c3aed, #db2777);
+  box-shadow: 0 0 14px -2px rgba(167, 139, 250, 0.85);
+}
+
+.cosmos-chip {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.25rem;
+  padding: 0 0.9rem;
+  border-radius: 999px;
+  font-size: 0.8125rem;
+  color: var(--fg);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(196, 181, 253, 0.2);
+}
+
+.cosmos-glass {
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02));
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  box-shadow:
+    0 30px 80px -30px rgba(124, 58, 237, 0.55),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cosmos-star,
+  .cosmos-orbit,
+  .cosmos-title,
+  .cosmos-beta-dot {
+    animation: none;
+  }
+}

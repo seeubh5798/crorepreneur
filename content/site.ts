@@ -963,26 +963,27 @@ export const process = {
 
 /**
  * Our own product, Cosmos AI, at cosmos.crorepreneur.com. It is invite-only while we test it:
- * people with a login sign in; everyone else emails us and gets a personal link to create one.
+ * "Explore" opens its own home page (what it does, free tools, sign in) in a new tab; anyone
+ * without a login emails us and gets a personal link to create one.
  */
 export const cosmos = {
   label: "Our product",
   title: "Cosmos AI",
-  /** The tag beside the title while Cosmos AI is in testing. */
+  /** The tag beside the title while Cosmos AI is in testing; remove both when it leaves beta. */
   badge: "Beta",
-  statement: "Script in. Reel out.",
-  body: "The platform we built to make and run short-video campaigns. Paste a script and get a finished AI video reel, approved by your team, posted everywhere your audience scrolls, with every comment answered and every click and sale tracked back to the reel.",
-  pointsLabel: "What it does",
-  points: [
-    "Turns a script into a ready-to-post AI video reel",
-    "Gets your team’s or client’s approval in one tap",
-    "Posts to Instagram, YouTube Shorts, TikTok, Snapchat, Moj and more",
-    "Answers comments and sends a DM with your product link",
-    "Tracks views, clicks and sales back to every reel",
-  ],
+  badgeNote: "Invite-only while we test",
+  /** Types itself out when the section comes into view; `typedHighlight` glows as it types. */
+  typed: ["Our own in-house AI,", "built for brands and creators."],
+  typedHighlight: "in-house AI",
+  /** The name, explained: the first word is said in the serif voice. */
+  meaning: { word: "Kosmos", rest: "is Greek for order: a universe where everything has its place." },
+  /** The pitch, with `highlight` set bold and glowing where it appears. */
+  body: "Short video today is chaos: the script in one app, the edit in another, posting, comments and sales scattered across ten more. Cosmos AI is our own in-house AI that pulls it all into one orbit. A script becomes a finished reel, approved, posted everywhere your audience scrolls, every comment answered and every rupee traced back to the reel.",
+  highlight: "our own in-house AI",
+  flowLabel: "One orbit, from script to sales",
+  flow: ["Script", "AI video reel", "Approved", "Instagram · YouTube · TikTok · Snapchat · Moj", "Comments answered", "Sales tracked"],
   access: {
-    badge: "Invite-only while we test",
-    title: "Try it",
+    title: "Try the beta",
     /** The product's own home page: what it does, the free tools, and Sign in for people with a login. */
     explore: { label: "Explore Cosmos AI", href: "https://cosmos.crorepreneur.com" },
     exploreLead: "See what it does, try the free tools, and sign in from there if you have your login.",
