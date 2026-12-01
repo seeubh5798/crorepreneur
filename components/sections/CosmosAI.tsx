@@ -61,7 +61,9 @@ export function CosmosAI() {
 
               <p className="mt-6 text-[0.9375rem] leading-[1.6] text-fg-2">{access.exploreLead}</p>
               <div className="mt-4">
-                <Button href={access.explore.href}>{access.explore.label}</Button>
+                <Button href={access.explore.href} external>
+                  {access.explore.label}
+                </Button>
               </div>
 
               <div className="mt-8 border-t border-line pt-6">

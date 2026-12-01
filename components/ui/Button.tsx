@@ -13,17 +13,21 @@ type ButtonProps = {
   enquiry?: boolean;
   /** Opens another pop-up by name instead (such as "apply", ApplyDialog); the link stays for no script. */
   opens?: string;
+  /** Opens another site in a new tab, so this one stays open behind it. */
+  external?: boolean;
   className?: string;
 };
 
 /** The primary call to action: a solid matte pill with an accent arrow. */
-export function Button({ href, children, size = "md", enquiry, opens, className }: ButtonProps) {
+export function Button({ href, children, size = "md", enquiry, opens, external, className }: ButtonProps) {
   const small = size === "sm";
   const large = size === "lg";
   return (
     <Magnetic>
       <a
         href={href}
+        target={external ? "_blank" : undefined}
+        rel={external ? "noopener noreferrer" : undefined}
         data-enquiry={enquiry ? "" : undefined}
         data-opens={opens}
         className={cn(
