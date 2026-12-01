@@ -90,6 +90,11 @@ export function Navbar() {
                     )}
                   >
                     {item.label}
+                    {"badge" in item ? (
+                      <span className="ml-1.5 inline-block rounded-full bg-accent-soft px-1.5 py-[3px] align-[2px] text-[0.625rem] font-semibold uppercase leading-none tracking-[0.06em] text-accent-text">
+                        {item.badge}
+                      </span>
+                    ) : null}
                   </a>
                 </li>
               ))}

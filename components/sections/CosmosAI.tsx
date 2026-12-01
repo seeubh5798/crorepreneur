@@ -21,9 +21,14 @@ export function CosmosAI() {
 
         <div className="mt-6 grid gap-10 lg:mt-[min(1.5rem,2.5svh)] lg:grid-cols-12 lg:items-center lg:gap-x-12">
           <Reveal className="lg:col-span-7">
-            <h2 id="cosmos-ai-title" className="section-title">
-              {cosmos.title}
-            </h2>
+            <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+              <h2 id="cosmos-ai-title" className="section-title">
+                {cosmos.title}
+              </h2>
+              <span className="rounded-full bg-accent-soft px-3 py-1.5 text-[0.8125rem] font-semibold uppercase leading-none tracking-[0.08em] text-accent-text">
+                {cosmos.badge}
+              </span>
+            </div>
             <p className="display mt-4 text-[clamp(1.375rem,2.4vw,1.875rem)] leading-[1.15] tracking-[-0.03em] text-fg lg:mt-[min(1.25rem,2svh)] lg:text-[clamp(1.25rem,min(2.2vw,3.4svh),1.875rem)]">
               {cosmos.statement}
             </p>

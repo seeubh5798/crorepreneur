@@ -12,7 +12,8 @@ export const site = {
     { label: "Work", href: "#work" },
     { label: "Services", href: "#services" },
     { label: "Approach", href: "#approach" },
-    { label: "Cosmos AI", href: "#cosmos-ai" },
+    /** `badge` adds a small tag after the label; remove it when Cosmos AI leaves beta. */
+    { label: "Cosmos AI", href: "#cosmos-ai", badge: "Beta" },
     { label: "Founder", href: "#founder" },
   ],
   /** The About page, linked from the navigation, the founder section and the footer. */
@@ -967,6 +968,8 @@ export const process = {
 export const cosmos = {
   label: "Our product",
   title: "Cosmos AI",
+  /** The tag beside the title while Cosmos AI is in testing. */
+  badge: "Beta",
   statement: "Script in. Reel out.",
   body: "The platform we built to make and run short-video campaigns. Paste a script and get a finished AI video reel, approved by your team, posted everywhere your audience scrolls, with every comment answered and every click and sale tracked back to the reel.",
   pointsLabel: "What it does",
